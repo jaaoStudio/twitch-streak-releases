@@ -29,6 +29,10 @@
         {
           "version": "0.2.1",
           "update_link": "https://github.com/jaaoStudio/twitch-streak-releases/releases/download/v0.2.1/twitch_streak-0.2.1.xpi"
+        },
+        {
+          "version": "0.2.2",
+          "update_link": "https://github.com/jaaoStudio/twitch-streak-releases/releases/download/v0.2.2/twitch_streak-0.2.2.xpi"
         }
       ]
     }
